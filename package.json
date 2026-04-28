@@ -1,0 +1,15 @@
+{
+  "name": "vipprafest-contact-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "nodemailer": "^8.0.6",
+    "zod": "^4.3.6"
+  }
+}
+
